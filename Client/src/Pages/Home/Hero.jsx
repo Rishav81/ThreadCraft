@@ -45,7 +45,7 @@ const Hero = () => {
 
       <section className="relative h-[85vh] min-h-[500px] w-full overflow-hidden md:h-screen  ">
         {/* Background Image */}
-        <motion.img
+        {/* <motion.img
           src="/Images/Profile.webp"
           alt="Profile"
           fetchPriority="high"
@@ -60,6 +60,15 @@ const Hero = () => {
             repeat: Infinity,
             ease: "easeInOut",
           }}
+        /> */}
+
+        <img
+          src="/Images/Profile.webp"
+          alt="Profile"
+          fetchPriority="high"
+          loading="eager"
+          decoding="async"
+          className="absolute inset-0 h-full lg:h-fit w-full object-cover object-[20%_center] md:object-center"
         />
 
         {/* Dark Overlay */}
